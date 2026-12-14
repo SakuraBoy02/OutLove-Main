@@ -31,7 +31,6 @@
 //         nextSlide.classList.remove('hidden');
 //     })
 // });
-<<<<<<< HEAD
 console.log("JavaScript подключен!");
 const galleries = {
   village: [
@@ -441,91 +440,6 @@ if (futureCarousel && futureSlides.length && futureIndicators.length) {
 
   updateFutureIndicator();
 }
-=======
-
-const galleries = {
-  village:[
-    
-    {src: "./Photo/.jpg", big: true},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: true},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false}
-  ],
-
-  kaliningrad:[
-    // {title: "Our trip in Kaliningrad"},
-    {src: "./Photo/5354799430785243331Калининград.jpg", big: true},
-    {src: "./Photo/5354799430785243334Калининград.jpg", big: false},
-    {src: "./Photo/5354799430785243380Калининград.jpg", big: false},
-    {src: "./Photo/5354799430785243472Калининград.jpg", big: false},
-    {src: "./Photo/5355020282298571484Калининград.jpg", big: true},
-    {src: "./Photo/5357554643715692390Калининград.jpg", big: false},
-    {src: "./Photo/5357554643715692415Калининград.jpg", big: false},
-    {src: "./Photo/5357554643715692437Калининград.jpg", big: false},
-    {src: "./Photo/5357554643715692449Калининград.jpg", big: false},
-    {src: "./Photo/5357554643715692535Калининград.jpg", big: false}
-  ],
-
-  zelenogradsk:[
-    {src: "./Photo/.jpg", big: true},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: true},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false}
-  ],
-
-  sakura:[
-    {src: "./Photo/.jpg", big: true},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: true},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false}
-  ],
-
-  okeanarium:[
-    {src: "./Photo/.jpg", big: true},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: true},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false}
-  ],
-
-  beardrick:[
-    {src: "./Photo/.jpg", big: true},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: true},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false},
-    {src: "./Photo/.jpg", big: false}
-  ]
-}
-
->>>>>>> 4822e885b06dcf0217d437b04e250ebe479f1bc9
 
 
 document.querySelectorAll('.swiper-slide').forEach(slide => {
@@ -580,11 +494,7 @@ document.querySelectorAll('.content').forEach(card => {
       img.src = photo.src;
       img.classList.add('modal-photo');
 
-<<<<<<< HEAD
       if (photo.big) {
-=======
-      if(photo.big){
->>>>>>> 4822e885b06dcf0217d437b04e250ebe479f1bc9
         img.classList.add('gallery-big');
       }
 
@@ -602,13 +512,8 @@ closeBtn.addEventListener('click', () => {
   document.body.style.overflow = 'auto';
 });
 
-<<<<<<< HEAD
 modal.addEventListener('click', (event) => {
   if (event.target === modal) {
-=======
-modal.addEventListener('click', (event) =>{
-  if (event.target === modal){
->>>>>>> 4822e885b06dcf0217d437b04e250ebe479f1bc9
     modal.classList.remove('active');
     document.body.style.overflow = 'auto';
   }
@@ -619,24 +524,15 @@ const viewerImage = document.getElementById('viewerImage');
 
 document.addEventListener('click', e => {
 
-<<<<<<< HEAD
   if (e.target.classList.contains('modal-photo')) {
 
     viewerImage.src = e.target.src;
     viewer.classList.add('active');
   }
-=======
-    if(e.target.classList.contains('modal-photo')){
-
-        viewerImage.src = e.target.src;
-        viewer.classList.add('active');
-    }
->>>>>>> 4822e885b06dcf0217d437b04e250ebe479f1bc9
 
 });
 
 viewer.addEventListener('click', () => {
-<<<<<<< HEAD
   viewer.classList.remove('active');
 });
 
@@ -645,7 +541,4 @@ startButton.addEventListener("click", function() {
   quizScreen.hidden = false;
 
   showQuestion();
-=======
-    viewer.classList.remove('active');
->>>>>>> 4822e885b06dcf0217d437b04e250ebe479f1bc9
 });
