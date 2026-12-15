@@ -116,104 +116,104 @@ const galleries = {
 
 const questions = [
   {
-    question: "Question #1",
+    question: "What was I wearing when we first met?",
     answer: [
-      "Да",
-      "Нет",
-      "Нет",
-      "Нет"
+      "Бела футболка и черные шорты",
+      "Розовая майка и черные шорты",
+      "Белая футболка и белые шорты",
+      "Белая футболка и широкие черные шорты"
+    ],
+    correct: 2
+  },
+  {
+    question: "What is the name of the station where the dacha is located?",
+    answer: [
+      "Куолемаярви",
+      "Каннельярви",
+      "Калевала",
+      "Коральярви"
     ],
     correct: 0
   },
   {
-    question: "Question #2",
+    question: "Where did we go on our first mini date?",
     answer: [
-      "Нет",
-      "Нет",
-      "Нет",
-      "Да"
+      "В музей советских игровых автоматов",
+      "Просто гуляли по парку 300-летия",
+      "На озерки собирали домик",
+      "В кинотеатр"
+    ],
+    correct: 2
+  },
+  {
+    question: "When did I first come to your coffee shop?",
+    answer: [
+      "В тот же день когда вернулся домой",
+      "На следующий день после возвращения домой",
+      "Через два дня после возвращения домой",
+      "Через неделю после возвращения домой"
+    ],
+    correct: 0
+  },
+  {
+    question: "What date was our first romantic evening?",
+    answer: [
+      "20.08.2025",
+      "21.08.2025",
+      "19.08.2025",
+      "23.08.2025"
+    ],
+    correct: 2
+  },
+  {
+    question: "Where did we have our first sex?",
+    answer: [
+      "В комнате где спала тетя Надя",
+      "Во втором доме",
+      "В бане",
+      "В комнате где мы спали"
+    ],
+    correct: 1
+  },
+  {
+    question: "What time did we go to the lake?",
+    answer: [
+      "Примерно 2 PM",
+      "Примерно 3 PM",
+      "Примерно 4 PM",
+      "Примерно 5 PM"
+    ],
+    correct: 2
+  },
+  {
+    question: "What did I give you for the very first time?",
+    answer: [
+      "Наушники Marshall",
+      "Серебрянное кольцо",
+      "Цветы",
+      "Лабубу мармелад и цветы"
     ],
     correct: 3
   },
   {
-    question: "Question #2",
+    question: "Where did we spend my birthday?",
     answer: [
-      "Нет",
-      "Нет",
-      "Нет",
-      "Да"
+      "Не далеко от Янино",
+      "Не далеко от Сосново",
+      "Не далеко от Сертолово",
+      "Не далеко от Рощино"
     ],
-    correct: 3
+    correct: 1
   },
   {
-    question: "Question #2",
+    question: "What was the name of the restaurant we really liked in Kaliningrad?",
     answer: [
-      "Нет",
-      "Нет",
-      "Нет",
-      "Да"
+      "Ростерхит",
+      "Königsbäcker",
+      "Облака в Зеленоградске",
+      "Мангал House в Зеленоградске"
     ],
-    correct: 3
-  },
-  {
-    question: "Question #2",
-    answer: [
-      "Нет",
-      "Нет",
-      "Нет",
-      "Да"
-    ],
-    correct: 3
-  },
-  {
-    question: "Question #2",
-    answer: [
-      "Нет",
-      "Нет",
-      "Нет",
-      "Да"
-    ],
-    correct: 3
-  },
-  {
-    question: "Question #2",
-    answer: [
-      "Нет",
-      "Нет",
-      "Нет",
-      "Да"
-    ],
-    correct: 3
-  },
-  {
-    question: "Question #2",
-    answer: [
-      "Нет",
-      "Нет",
-      "Нет",
-      "Да"
-    ],
-    correct: 3
-  },
-  {
-    question: "Question #2",
-    answer: [
-      "Нет",
-      "Нет",
-      "Нет",
-      "Да"
-    ],
-    correct: 3
-  },
-  {
-    question: "Question #2",
-    answer: [
-      "Нет",
-      "Нет",
-      "Нет",
-      "Да"
-    ],
-    correct: 3
+    correct: 1
   },
 ];
 
