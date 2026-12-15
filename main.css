@@ -1272,17 +1272,21 @@ h6 {
   grid-template-columns: repeat(2, 1fr);
   gap: 15px;
 
-  padding: 20%;
+  padding: 10%;
   min-height: 75px;
+  max-height: 450px;
   border: 2px solid #f1e4dc;
   border-radius: 15px;
   background: #fffaf7;
   color: #4c4848;
   font-size: 16px;
-  cursor: pointer;
+  cursor:default;
   transition: all 0.3s ease;
 }
 
+.mini-test_answer-data{
+  color: #ffbe98;
+}
 
 .mini-test_answer-data:hover {
   border-color: #ffbe98;
@@ -1585,6 +1589,120 @@ h6 {
     display: none !important;
 }
 
+#test-quiz {
+    max-width: 760px;
+    width: 90%;
+    margin: 40px auto;
+    padding: 40px 35px;
+
+    background: #fffaf7;
+    border-radius: 30px;
+    box-sizing: border-box;
+}
+
+#answer-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    width: 100%;
+}
+
+.mini-test_answer {
+    width: 100%;
+    padding: 17px 22px;
+
+    border: 1px solid #f0ddd2;
+    border-radius: 18px;
+
+    background: #ffffff;
+    color: #4c4848;
+
+    font-family: Arial, sans-serif;
+    
+    font-size: 15px;
+    font-weight: 500;
+
+    text-align: left;
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.mini-test_answer:hover {
+    background: #fff1e9;
+    border-color: #ffbe98;
+
+    transform: translateX(5px);
+}
+
+.mini-test_answer.selected {
+    background: #ffbe98;
+    border-color: #ffbe98;
+
+    color: #4c4848;
+
+    box-shadow: 0 5px 14px rgba(220, 150, 115, 0.18);
+}
+
+.mini-test_answer.selected:hover {
+    transform: none;
+}
+
+@media (max-width: 600px) {
+    #test-quiz {
+        width: 95%;
+        padding: 30px 18px;
+    }
+
+    #question-title {
+        font-size: 24px;
+        margin: 20px 0 25px;
+    }
+
+    .mini-test_answer {
+        padding: 15px 17px;
+        font-size: 14px;
+    }
+}
+
+/* Анимация результатов */
+
+@keyframes answerAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.mini-test_answer {
+    animation: answerAppear 0.45s ease both;
+}
+
+.mini-test_answer:nth-child(1) {
+    animation-delay: 0.05s;
+}
+
+.mini-test_answer:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.mini-test_answer:nth-child(3) {
+    animation-delay: 0.15s;
+}
+
+.mini-test_answer:nth-child(4) {
+    animation-delay: 0.2s;
+}
 
 .contacts-happy-text {
   max-width: 1400px;
