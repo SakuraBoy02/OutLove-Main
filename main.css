@@ -32,12 +32,12 @@ html {
   scroll-behavior: smooth;
 }
 
-/* h4 {
-  width: 730px;
-  text-indent: 1.5em;
-  font-weight: 400;
-  padding-left: 100px;
-} */
+html, body{
+
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
 
 p {
   margin: 0;
@@ -59,10 +59,15 @@ img {
 }
 
 .container {
-  width: var(--page-width);
+  /* width: var(--page-width);
   max-width: calc(100% - 40px);
 
+  margin: 3% auto 0; */
+  width: 100%;
+  max-width: var(--page-width);
   margin: 3% auto 0;
+  padding: 0 var(--page-padding);
+  box-sizing: border-box;
 }
 
 .header {
@@ -1266,9 +1271,7 @@ h6 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 15px;
-}
 
-.mini-test_answers {
   padding: 20%;
   min-height: 75px;
   border: 2px solid #f1e4dc;
@@ -1280,10 +1283,12 @@ h6 {
   transition: all 0.3s ease;
 }
 
+
 .mini-test_answer-data:hover {
   border-color: #ffbe98;
   background: #fff1e8;
   transform: translateY(-2px);
+  cursor: pointer;
 }
 
 .mini-test_controls {
@@ -1292,10 +1297,10 @@ h6 {
   margin-top: 35px;
 }
 
-.mini-test_result {
+/* .mini-test_result {
   text-align: center;
   padding: 40px 20px;
-}
+} */
 
 .mini-test_result h3 {
   color: #4c4848;
