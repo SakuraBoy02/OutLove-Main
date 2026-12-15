@@ -419,7 +419,7 @@ img {
 .content img {
   width: 99%;
   border-radius: 25px;
-  border: .2rem solid #ffbe98;
+  border: .2rem solid #fff7f2;
   cursor: pointer;
 }
 
@@ -449,7 +449,7 @@ img {
   font-size: 1rem;
   color: #4c4848;
   border: #ffbe98;
-  background-color: #ffbe98;
+  background-color: #fff7f2;
   margin: 1rem 0;
   cursor: pointer;
 }
@@ -751,7 +751,7 @@ h5 {
 
 .advantages-card--back {
   padding: 30px;
-  background-color: var(--accent-color);
+  background-color: #fff7f2;
 
   transform: rotateY(180deg);
 }
@@ -916,6 +916,7 @@ h6 {
 }
 
 .future-carousel-main {
+  background: #fff7f2;
   flex: 0 0 100%;
   min-width: 0;
 
