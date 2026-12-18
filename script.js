@@ -35,16 +35,16 @@ console.log("JavaScript подключен!");
 const galleries = {
   village: [
 
-    { src: "./Photo/.jpg", big: true },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: true },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false }
+    { src: "./Photo/5287622435719027439Дача.jpg", big: true },
+    { src: "./Photo/5296255358638695190Дача.jpg", big: false },
+    { src: "./Photo/5296255358638695222Дача.jpg", big: false },
+    { src: "./Photo/5296255358638695186Дача.jpg", big: false },
+    { src: "./Photo/5296255358638695067Дача.jpg", big: true },
+    { src: "./Photo/5296255358638695076Дача.jpg", big: false },
+    { src: "./Photo/5296255358638695160Дача.jpg", big: false },
+    { src: "./Photo/5287622435719027447Дача.jpg", big: false },
+    { src: "./Photo/5296255358638695222Дача.jpg", big: false },
+    { src: "./Photo/5287622435719027441Дача.jpg", big: false }
   ],
 
   kaliningrad: [
@@ -62,42 +62,42 @@ const galleries = {
   ],
 
   zelenogradsk: [
-    { src: "./Photo/.jpg", big: true },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: true },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false }
+    { src: "./Photo/5359815939702070864Зеленоградск.jpg", big: true },
+    { src: "./Photo/5359815939702070803Зеленоградск.jpg", big: false },
+    { src: "./Photo/5359815939702070743Зеленоградск.jpg", big: false },
+    { src: "./Photo/5359815939702070671Зеленоградск.jpg", big: false },
+    { src: "./Photo/5359815939702070684Зеленоградск.jpg", big: false },
+    { src: "./Photo/5359815939702070895Зеленоградск.jpg", big: true },
+    { src: "./Photo/5359815939702070842Зеленоградск.jpg", big: false },
+    { src: "./Photo/5359815939702070966Зеленоградск.jpg", big: false },
+    { src: "./Photo/5359815939702070985Зеленоградск.jpg", big: false },
+    { src: "./Photo/5359815939702070666Зеленоградск.jpg", big: false }
   ],
 
   sakura: [
-    { src: "./Photo/.jpg", big: true },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: true },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false }
+    { src: "./Photo/5452131116358768611Сакура.jpg", big: true },
+    { src: "./Photo/5452131116358768532Сакура.jpg", big: false },
+    { src: "./Photo/5452131116358768576Сакура.jpg", big: false },
+    { src: "./Photo/5458768932480160990Комарово.jpg", big: false },
+    { src: "./Photo/5458768932480160924Комарово.jpg", big: false },
+    { src: "./Photo/5458768932480161062Комарово.jpg", big: true },
+    { src: "./Photo/5458768932480161069Комарово.jpg", big: false },
+    { src: "./Photo/5458768932480161086Комарово.jpg", big: false },
+    { src: "./Photo/5458768932480160986Комарово.jpg", big: false },
+    { src: "./Photo/5458768932480161011Комарово.jpg", big: false }
   ],
 
   okeanarium: [
-    { src: "./Photo/.jpg", big: true },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: true },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false },
-    { src: "./Photo/.jpg", big: false }
+    { src: "./Photo/5289707513492217684Океанариум2.png", big: true },
+    { src: "./Photo/5289707513492217484Океанариум.jpg", big: false },
+    { src: "./Photo/5289707513492217472Океанариум.jpg", big: false },
+    { src: "./Photo/5289707513492217517Океанариум.jpg", big: false },
+    { src: "./Photo/5289707513492217577Океанариум.jpg", big: false },
+    { src: "./Photo/5289707513492217754Океанариум.jpg", big: true },
+    { src: "./Photo/5289707513492217667Океанариум.jpg", big: false },
+    { src: "./Photo/5289707513492217656Океанариум.jpg", big: false },
+    { src: "./Photo/5289707513492217832Океанариум.jpg", big: false },
+    { src: "./Photo/5289707513492217831Океанариум.jpg", big: false }
   ],
 
   beardrick: [
@@ -113,6 +113,10 @@ const galleries = {
     { src: "./Photo/.jpg", big: false }
   ]
 }
+
+
+//--------------------------Mini-test---------------------------------------------
+
 
 const questions = [
   {
@@ -351,7 +355,7 @@ restartButton.addEventListener("click", function() {
   progressPercent.textContent = "0%";
 });
 
-
+//----------------------------------------------------------------------------
 
 
 const futureCarousel = document.querySelector(".future-main");
@@ -456,7 +460,7 @@ document.querySelectorAll('.swiper-slide').forEach(slide => {
 // });
 var swiper = new Swiper('.mySwiper', {
   effect: 'coverflow',
-  grabCursor: false,
+  grabCursor: true,
   centeredSlides: true,
 
   slidesPerView: 'auto',
@@ -532,6 +536,9 @@ document.addEventListener('click', e => {
 
 });
 
+
+
+//---------------mini-test continued------
 viewer.addEventListener('click', () => {
   viewer.classList.remove('active');
 });

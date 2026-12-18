@@ -412,7 +412,7 @@ img {
   border-radius: 20px;
   border: .2rem solid var(--accent-color);
 
-  cursor: pointer;
+  cursor: grab;
   box-sizing: border-box;
 }
 
