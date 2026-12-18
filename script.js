@@ -100,7 +100,7 @@ const galleries = {
     { src: "./Photo/5289707513492217831Океанариум.jpg", big: false }
   ],
 
-  beardrick: [
+  bearbrick: [
     { src: "./Photo/.jpg", big: true },
     { src: "./Photo/.jpg", big: false },
     { src: "./Photo/.jpg", big: false },
